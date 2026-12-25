@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-xcudi8o5TwSODdWAfxBuUb5i+C3yZujGV+NX80uzdsI=' 'sha256-C0/qNIZCwjAXe8mXUqzbgdRaicA6UjklGqgF+txIjh0=' blob:; style-src 'sha256-3xV7i91rZTH0jCrs7jU0UI1CDo+YoYpROVR1aq/sId4='; font-src https://fonts.gstatic.com; img-src data: https://tile.openstreetmap.org; connect-src https://bpkulgcrjylrrovlnnuj.supabase.co wss://bpkulgcrjylrrovlnnuj.supabase.co; base-uri 'none'; form-action 'none'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-xcudi8o5TwSODdWAfxBuUb5i+C3yZujGV+NX80uzdsI=' 'sha256-C0/qNIZCwjAXe8mXUqzbgdRaicA6UjklGqgF+txIjh0=' blob:; style-src 'sha256-t4/i1LEx54a5KFh+pYThFshuFPPPBNh+Mr4Uvl0dZzI='; font-src https://fonts.gstatic.com; img-src data: https://tile.openstreetmap.org; connect-src https://bpkulgcrjylrrovlnnuj.supabase.co wss://bpkulgcrjylrrovlnnuj.supabase.co; base-uri 'none'; form-action 'none'" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
 <meta name="theme-color" content="#0b0820" />
 <meta name="robots" content="noindex" />
@@ -4027,6 +4027,12 @@ button.event:active {
     display: grid;
     grid-template-columns: max-content;
     line-height: 1.35;
+  }
+}
+
+@media (max-width: 399.9px) {
+  .days-table :is(th, td) {
+    padding-inline: 5px; /* a stay of ten hours and more fits as well */
   }
 }
 
