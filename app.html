@@ -2,12 +2,16 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-xcudi8o5TwSODdWAfxBuUb5i+C3yZujGV+NX80uzdsI=' 'sha256-C0/qNIZCwjAXe8mXUqzbgdRaicA6UjklGqgF+txIjh0=' blob:; style-src 'sha256-My8CjgKZkFyYMpe/B2PbGtiHf7/9dCAghbJYLMTOvTI='; font-src https://fonts.gstatic.com; img-src data: https://tile.openstreetmap.org; connect-src https://bpkulgcrjylrrovlnnuj.supabase.co wss://bpkulgcrjylrrovlnnuj.supabase.co; base-uri 'none'; form-action 'none'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-xcudi8o5TwSODdWAfxBuUb5i+C3yZujGV+NX80uzdsI=' 'sha256-C0/qNIZCwjAXe8mXUqzbgdRaicA6UjklGqgF+txIjh0=' blob:; style-src 'sha256-qQo4pMG5jN5zPld/9soviJvljWmhrRrKTzWEXvDORlQ='; font-src https://fonts.gstatic.com; img-src data: https://tile.openstreetmap.org; connect-src https://bpkulgcrjylrrovlnnuj.supabase.co wss://bpkulgcrjylrrovlnnuj.supabase.co; base-uri 'none'; form-action 'none'" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
 <meta name="theme-color" content="#0b0820" />
 <meta name="robots" content="noindex" />
 <meta name="description" content="نظام حضور وانصراف لموظفي Shadow Gaming." />
 <title>Shadow Gaming | حضور الموظفين</title>
+<meta property="og:title" content="Shadow Gaming | حضور الموظفين" />
+<meta property="og:description" content="نظام حضور وانصراف لموظفي Shadow Gaming." />
+<meta property="og:image" content="https://iq-web.github.io/shadow-gaming/cover.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJza3kiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzRhYTNmZiIgLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMDU4ZDAiIC8+PC9saW5lYXJHcmFkaWVudD4KICA8bGluZWFyR3JhZGllbnQgaWQ9ImdsYXNzIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjU1IiAvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMTIiIC8+PC9saW5lYXJHcmFkaWVudD4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNSIgZmlsbD0idXJsKCNza3kpIiAvPgogIDxwYXRoIGQ9Ik0xMCA0NWEyMiAyMiAwIDAgMSA0NCAweiIgZmlsbD0idXJsKCNnbGFzcykiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+CiAgPGNpcmNsZSBjeD0iMzIiIGN5PSIzMS41MDAiIHI9IjQuNjAwIiBmaWxsPSIjZmZmIiAvPgogIDxwYXRoIGQ9Ik0yMy41MDAgNDVjMC01IDMuNDAwLTcuNzAwIDguNTAwLTcuNzAwczguNTAwIDIuNzAwIDguNTAwIDcuNzAweiIgZmlsbD0iI2ZmZiIgLz4KICA8cGF0aCBkPSJNOCA1MC41MDBoNDgiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii45IiAvPgo8L3N2Zz4K" type="image/svg+xml" />
 <link rel="preconnect" href="https://bpkulgcrjylrrovlnnuj.supabase.co" crossorigin />
 <script>// Loaded before the styles so the page never flashes in the wrong theme. The site is dark
@@ -90,7 +94,7 @@ window.theme = (() => {
   --brand: #5f49f5;
   --brand-hover: #4f39e6;
   --danger: #d81f3a;
-  --glow: linear-gradient(120deg, #7a5cff, #5f49f5 45%, #3f7bff);
+  --glow: linear-gradient(120deg, #7657fb, #5c46f0 45%, #3872f0);
 }
 
 /* The page, and what lies on it from the back to the front: noon over a white city */
@@ -124,7 +128,7 @@ window.theme = (() => {
     --shadow-1: inset 0 1px rgb(255 255 255 / 0.1), inset 0 0 0 1px rgb(255 255 255 / 0.07), 0 26px 60px -28px rgb(2 1 14 / 0.95);
     --shadow-2: inset 0 1px rgb(255 255 255 / 0.14), inset 0 0 0 1px rgb(255 255 255 / 0.09), 0 26px 60px -18px rgb(2 1 14 / 0.95);
     --shadow-3: inset 0 1px rgb(255 255 255 / 0.14), inset 0 0 0 1px rgb(255 255 255 / 0.09), 0 30px 100px -20px rgb(0 0 0 / 0.95);
-    --glow: linear-gradient(120deg, #8f73ff, #6a50f7 45%, #3f86ff);
+    --glow: linear-gradient(120deg, #8163f8, #6248f0 45%, #3672ee);
   }
 }
 
