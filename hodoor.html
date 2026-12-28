@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl" data-name="محلك" data-kind="sale">
 <head>
 <meta charset="utf-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ABwOqyylqixq/XUxlISWnfdT8M3YVLJSgPgJyNjmzr8='; style-src 'sha256-VUZlHxdv2l1qqY15QfUxW8DoReCkV6BhWifD9la/uIo='; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://bpkulgcrjylrrovlnnuj.supabase.co; frame-src 'self'; base-uri 'none'; form-action 'none'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-1ZqVVVREaWlYAFd3986n0rq2GnMcDhNAvZAm+y2toFY='; style-src 'sha256-VUZlHxdv2l1qqY15QfUxW8DoReCkV6BhWifD9la/uIo='; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://bpkulgcrjylrrovlnnuj.supabase.co; frame-src 'self'; base-uri 'none'; form-action 'none'" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
 <meta name="theme-color" content="#0c0a24" />
 <meta name="description" content="يدخل الموظف فيُسجَّل وحده، ويخرج فيصلك تنبيه. جرّبه باسم محلك." />
@@ -1371,7 +1371,7 @@ class City {
   shine = 0.09
   toys = null
 
-  constructor(canvas, city, { name = '', isLight = false, isPlain = false } = {}) {
+  constructor(canvas, city, { name = '', isLight = false } = {}) {
     this.canvas = canvas
     this.city = city
     const gl = canvas.getContext('webgl2', { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'high-performance' })
@@ -1405,7 +1405,7 @@ class City {
     const { houses, streets, shop, half, middle } = city
     this.square = [...middle, half]
     this.near = this.mesh(houseMesh(houses, true))
-    this.away = isPlain ? null : this.mesh(houseMesh(houses.filter(({ ring }) => areaOf(ring) > (isLight ? 1.3 : 0.7)), false))
+    this.away = this.mesh(houseMesh(houses.filter(({ ring }) => areaOf(ring) > (isLight ? 1.3 : 0.7)), false))
     this.streets = streets.length ? this.mesh(streetMesh(streets)) : null
     const { parts, ...built } = shopMesh(shop, TALL, 0.95)
     this.shop = this.mesh(built)
@@ -1416,7 +1416,6 @@ class City {
     const lamps = lampsAlong(streets)
     this.lamps = this.spriteMesh(lamps)
     this.lampCount = lamps.length
-    this.isPlain = isPlain
     this.write(name)
     this.bake()
     this.targets = null
@@ -1544,7 +1543,7 @@ class City {
   bake() {
     const { gl } = this
     const size = this.isLight ? 768 : 1024
-    const wrap = this.isPlain ? gl.CLAMP_TO_EDGE : gl.MIRRORED_REPEAT
+    const wrap = gl.MIRRORED_REPEAT
     const plain = [gl.RGBA8, gl.RGBA, gl.UNSIGNED_BYTE]
     this.plan = this.texture(size, size, plain, { wrap })
     const frame = this.frameOf(this.plan)
@@ -1657,7 +1656,6 @@ class City {
     return { x: ((m[0] * x + m[4] * y + m[8] * z + m[12]) / w) * 0.5 + 0.5, y: 0.5 - ((m[1] * x + m[5] * y + m[9] * z + m[13]) / w) * 0.5, far: w }
   }
   tiles() {
-    if (this.isPlain) return [[0, 0]]
     const { eye, to } = this.camera
     const [cx, cz, half] = this.square
     const ahead = unit([to[0] - eye[0], 0, to[2] - eye[2]])
