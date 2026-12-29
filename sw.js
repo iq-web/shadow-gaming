@@ -10,7 +10,7 @@ addEventListener('push', (event) => {
   try {
     note = event.data.json()
   } catch {
-    note = { title: 'حضور', body: 'هناك جديد. افتح الموقع.', url: 'app.html' }
+    note = { title: 'Shadow Gaming', body: 'هناك جديد. افتح الموقع.', url: 'app.html' }
   }
   const { title, body, tag, at, urgent, url } = note
   const options = { body, tag, renotify: Boolean(tag), timestamp: at, icon: 'icon-192.png', badge: 'badge-96.png', lang: 'ar', dir: 'rtl', requireInteraction: Boolean(urgent), vibrate: urgent ? [220, 100, 220, 100, 220] : [140], data: { url } }

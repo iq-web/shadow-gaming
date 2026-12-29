@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl" data-name="Shadow Gaming" data-kind="shop">
 <head>
 <meta charset="utf-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-VBrevyUNF6oiRuzr1NCqS8LyL9nSyYfwuiDSHklY7Ys='; style-src 'sha256-fB2YPVIemNwgfMeAKlLZVUyKpitGIVxz/CZ1IaHv02Q='; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src 'self'; base-uri 'none'; form-action 'none'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-VBrevyUNF6oiRuzr1NCqS8LyL9nSyYfwuiDSHklY7Ys='; style-src 'sha256-tld7Wh5H5Hy+wXGnlCLxURpbZO3zX7XrWP9e27odCxI='; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src 'self'; base-uri 'none'; form-action 'none'" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
 <meta name="theme-color" content="#0c0a24" />
 <meta name="robots" content="noindex" />
@@ -200,6 +200,8 @@ a.down.rise { animation-delay: 1s; }
 .last .pill-glass { background: rgb(24 14 58 / 0.62); border-color: rgb(255 255 255 / 0.3); }
 .last p { font-size: clamp(17px, 1.7vw, 21px); font-weight: 500; text-shadow: 0 2px 18px rgb(20 6 50 / 0.8); }
 footer { position: relative; isolation: isolate; max-width: 760px; font-size: 13px; line-height: 1.7; color: rgb(255 255 255 / 0.86); text-shadow: 0 1px 10px rgb(10 4 30 / 0.95); }
+footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 26px; margin-bottom: 12px; font-size: 15.5px; font-weight: 600; }
+footer nav a { padding: 6px 2px; }
 footer::before { content: ''; position: absolute; z-index: -1; inset: -46px calc(50% - 50vw) -80px; background: linear-gradient(rgb(8 6 26 / 0), rgb(8 6 26 / 0.8) 32%); pointer-events: none; }
 @media (max-width: 1000px) {
 .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -447,7 +449,10 @@ h1 br { display: none; }
         <a class="pill pill-glass" href="demo.html?me">صفحة الموظف</a>
       </div>
     </div>
-    <footer>النسخة التجريبية بأسماء وأوقات غير حقيقية. الخريطة: <span dir="ltr">© OpenStreetMap contributors, Overture Maps Foundation, Microsoft</span></footer>
+    <footer>
+      <nav><a href="guide.html">دليل الاستخدام</a><a href="privacy.html">الخصوصية</a></nav>
+      النسخة التجريبية بأسماء وأوقات غير حقيقية. الخريطة: <span dir="ltr">© OpenStreetMap contributors, Overture Maps Foundation, Microsoft</span>
+    </footer>
   </section>
   
 </main>
