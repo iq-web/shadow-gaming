@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-xCFI0S4vDsHCmqmteo33+PKmg+2JQ2GU39Y6LeNY9oA='; style-src 'sha256-FJ5NCj2tH9iRk/nyWiFQK+ZIFthES2GuB35jF6i3a88='; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://bpkulgcrjylrrovlnnuj.supabase.co; base-uri 'none'; form-action 'none'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-xCFI0S4vDsHCmqmteo33+PKmg+2JQ2GU39Y6LeNY9oA='; style-src 'sha256-+3IvaWPtOPr10iTd50Y4PYNDCBlQOqRyBaMCAnZ1lu0='; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://bpkulgcrjylrrovlnnuj.supabase.co; base-uri 'none'; form-action 'none'" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#0c0a24" />
 <meta name="description" content="خطوات قصيرة مع الصور، للإدارة وللموظف." />
@@ -146,18 +146,16 @@ a.down.rise { animation-delay: 1s; }
 .month-text { display: grid; gap: 18px; }
 .month-text h2 { font-size: clamp(34px, 4.4vw, 58px); }
 .sheet { display: grid; gap: 4px; padding: 16px; border-radius: 34px; background: var(--glass); border: 1px solid var(--edge); box-shadow: inset 0 1px rgb(255 255 255 / 0.16), 0 50px 120px -40px rgb(80 50 255 / 0.8); backdrop-filter: blur(26px) saturate(1.6); -webkit-backdrop-filter: blur(26px) saturate(1.6); }
-.sheet-row { display: grid; grid-template-columns: auto minmax(84px, 1fr) minmax(60px, 1.2fr) 5em 5.4em; align-items: center; gap: 12px; padding: 9px 8px; font-size: 15.5px; font-variant-numeric: tabular-nums; }
+.sheet-row { display: grid; grid-template-columns: auto minmax(84px, 1fr) minmax(60px, 1.2fr) 5.4em; align-items: center; gap: 12px; padding: 9px 8px; font-size: 15.5px; font-variant-numeric: tabular-nums; }
 .sheet-row b { font-weight: 600; white-space: nowrap; }
 .sheet .face { width: 42px; height: 42px; }
 .track { height: 8px; border-radius: 8px; background: rgb(255 255 255 / 0.1); overflow: hidden; }
 .track i { display: block; height: 100%; border-radius: 8px; background: linear-gradient(to left, var(--violet), var(--cyan)); transform-origin: right; scale: var(--long, 0) 1; }
 .hours { color: var(--soft); text-align: end; white-space: nowrap; }
-.pay { text-align: end; font-weight: 600; }
 .sheet-sum { display: flex; align-items: center; gap: 16px; margin-top: 8px; padding: 14px 16px; border-radius: 22px; background: rgb(255 255 255 / 0.08); font-variant-numeric: tabular-nums; }
 .sheet-sum b { flex: 1; }
 .sheet-sum span { white-space: nowrap; }
-.sum-pay { font-size: 21px; font-weight: 700; }
-.sum-hours { color: var(--soft); }
+.sum-hours { font-size: 21px; font-weight: 700; }
 .more { width: min(1160px, 100%); margin-inline: auto; padding: 8svh 22px 16svh; display: grid; gap: 40px; justify-items: center; text-align: center; }
 .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; width: 100%; text-align: start; }
 .tile { display: grid; grid-template-rows: 1fr auto auto; gap: 6px; padding: 22px; border-radius: 32px; background: var(--glass); border: 1px solid var(--edge); box-shadow: inset 0 1px rgb(255 255 255 / 0.14), 0 40px 80px -40px rgb(4 2 20 / 0.9); backdrop-filter: blur(24px) saturate(1.5); -webkit-backdrop-filter: blur(24px) saturate(1.5); opacity: 0; translate: 0 50px; scale: 0.95; transition: opacity 0.7s ease, translate 0.9s cubic-bezier(0.16, 1, 0.3, 1), scale 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
@@ -240,11 +238,8 @@ body { font-size: 16px; }
 .sheet-row { grid-template-columns: auto 1fr 5.6em; gap: 2px 11px; font-size: 15px; padding: 8px 6px; }
 .sheet-row .track { grid-column: 2 / 3; grid-row: 2; }
 .sheet-row .face { grid-row: span 2; }
-.sheet-row .hours { grid-column: 3; grid-row: 2; font-size: 13.5px; }
-.sheet-row .pay { grid-column: 3; grid-row: 1; }
+.sheet-row .hours { grid-column: 3; grid-row: 1 / 3; align-self: center; font-size: 15px; }
 .sheet-sum { gap: 10px; padding: 12px 14px; }
-.sum-pay { font-size: 18px; }
-.sum-hours { font-size: 14px; }
 .grid { gap: 12px; }
 .tile, .tile-wide { grid-column: 1 / -1; }
 }
@@ -365,8 +360,8 @@ main { padding: 0; gap: 26px; }
     <img class="phone" src="guide-place.webp" width="780" height="1560" alt="الخريطة، والمبنى المختار مضيء" loading="lazy" decoding="async" draggable="false" />
   </article>
   <article class="card do">
-    <div class="do-text"><b>3</b><h3>أضف موظفيك</h3><p><strong>الموظفون</strong>، ثم <strong>إضافة</strong>. الاسم يكفي. بعدها اضغط <strong>ربط الموبايل</strong>، وأرسل له الرابط بواتساب.</p><p class="hint">اكتب وقت الدوام أيضاً، حتى يُحسب التأخير ويصلك إنذار الخروج.</p></div>
-    <img class="phone" src="guide-code.webp" width="780" height="1560" alt="رابط الموظف مع زر الإرسال بواتساب" loading="lazy" decoding="async" draggable="false" />
+    <div class="do-text"><b>3</b><h3>أضف موظفيك</h3><p><strong>الموظفون</strong>، ثم <strong>إضافة</strong>. الاسم يكفي. بعدها يظهر اسم وكلمة سر للدخول. اضغط <strong>حفظ</strong>، ثم <strong>إرسال بواتساب</strong>.</p><p class="hint">رابط واحد لكل الموظفين. ومن يكتب «حساب جديد» بنفسه، يظهر عندك في الرئيسية، ولا يدخل قبل أن تضغط <strong>قبول</strong>.</p></div>
+    <img class="phone" src="guide-code.webp" width="780" height="1560" alt="اسم الموظف وكلمة السر مع زر الإرسال بواتساب" loading="lazy" decoding="async" draggable="false" />
   </article>
   <article class="card do">
     <div class="do-text"><b>4</b><h3>شغّل الإشعارات</h3><p><strong>الإعدادات</strong>، ثم <strong>إشعارات الجهاز</strong>. يصلك الإنذار حتى والموقع مغلق.</p><p class="hint">على الآيفون: افتح الموقع في Safari، واضغط المشاركة، ثم «إضافة إلى الشاشة الرئيسية»، وافتحه من هناك.</p></div>
@@ -387,15 +382,15 @@ main { padding: 0; gap: 26px; }
 <section class="chapter" id="month">
   <h2>آخر الشهر</h2>
   <article class="card do">
-    <div class="do-text"><h3>الساعات والأجور محسوبة</h3><p>افتح <strong>الموظفون</strong>، ترَ ساعات كل موظف وما تدفعه له. المس اسمه لترى كل يوم.</p><p>ومن هناك: <strong>إرسال الكشف</strong> بواتساب، أو طباعته، أو <strong>ملف Excel</strong> لكل الموظفين.</p></div>
-    <img class="phone" src="guide-month.webp" width="780" height="1560" alt="قائمة الموظفين مع الساعات والأجور" loading="lazy" decoding="async" draggable="false" />
+    <div class="do-text"><h3>الساعات محسوبة</h3><p>افتح <strong>الموظفون</strong>، ترَ ساعات كل موظف. المس اسمه لترى كل يوم.</p><p>ومن هناك: <strong>إرسال الكشف</strong> بواتساب، أو طباعته، أو <strong>ملف Excel</strong> لكل الموظفين.</p></div>
+    <img class="phone" src="guide-month.webp" width="780" height="1560" alt="قائمة الموظفين مع الساعات" loading="lazy" decoding="async" draggable="false" />
   </article>
 </section>
 
 <section class="chapter" id="worker">
   <h2>للموظف</h2>
   <article class="card do">
-    <div class="do-text"><b>1</b><h3>افتح رابطك</h3><p>يصلك من الإدارة. افتحه على موبايلك، واضغط <strong>«هذا موبايلي»</strong>. مرة واحدة فقط.</p><p class="hint">على الآيفون: افتحه في Safari، وضع الصفحة على الشاشة الرئيسية كما هو مكتوب فيها، ثم افتحها من هناك.</p></div>
+    <div class="do-text"><b>1</b><h3>ادخل باسمك</h3><p>افتح رابط الموظفين على موبايلك، واكتب الاسم وكلمة السر من الإدارة. مرة واحدة فقط.</p><p>ليس عندك حساب؟ اضغط <strong>«حساب جديد»</strong>، وانتظر موافقة الإدارة. الإدارة ترى كلمة السر هذه، فلا تكتب كلمة سر تستخدمها في مكان آخر.</p><p class="hint">على الآيفون: افتحه في Safari، وضع الصفحة على الشاشة الرئيسية كما هو مكتوب فيها، ثم افتحها من هناك.</p></div>
     <img class="phone" src="guide-app.webp" width="780" height="1560" alt="صفحة الموظف أول مرة" loading="lazy" decoding="async" draggable="false" />
   </article>
   <article class="card do">
@@ -419,12 +414,13 @@ main { padding: 0; gap: 26px; }
     <div><h3>نسي الموظف تسجيل خروجه</h3><p>يصلك تنبيه، ويُحسب دوامه حتى نهايته. إذا ذهب في وقت آخر، المس اسمه، ثم اليوم، وصحّح الوقت.</p></div>
     <div><h3>خرج الموظف بدون أن يضغط</h3><p>إذا كانت صفحته مفتوحة، تنتبه وحدها ويصلك إنذار. أما إذا كانت مغلقة فلا تعرف، لأن المتصفح لا يرى مكان الموبايل والصفحة مغلقة. اتفق مع موظفيك على زر الخروج.</p></div>
     <div><h3>وصل إنذار خروج، والموظف لم يخرج</h3><p>داخل بعض المباني يضعف اللوكيشن. شغّل Wi-Fi على موبايل الموظف، فيصبح أدق. وإذا كان محلك أكبر من المبنى المرسوم، ارسمه بيدك من <strong>الإعدادات</strong>، ثم <strong>مبنى المحل</strong>.</p></div>
-    <div><h3>الموظف غيّر موبايله</h3><p>المس اسمه، ثم <strong>«ربط الموبايل»</strong>، وأرسل له الرابط الجديد. الموبايل الجديد يحل مكان القديم.</p></div>
+    <div><h3>الموظف غيّر موبايله</h3><p>يفتح رابط الموظفين على الموبايل الجديد، ويدخل بالاسم وكلمة السر نفسها. الموبايل الجديد يحل مكان القديم، ويصلك إشعار.</p></div>
     <div><h3>موظف ترك العمل</h3><p>المس اسمه، ثم <strong>«إيقاف الموظف»</strong>. تبقى كل سجلاته محفوظة.</p></div>
-    <div><h3>نسيت كلمة السر</h3><p>اطلب رابط بداية جديداً ممن جهّز لك النظام. الموظفون والسجلات تبقى كما هي.</p></div>
+    <div><h3>الموظف نسي كلمة سره</h3><p>المس اسمه، ثم <strong>«الحساب»</strong>، ثم علامة العين. وتستطيع تغييرها من هناك.</p></div>
+    <div><h3>نسيت كلمة سر الإدارة</h3><p>اطلب رابط بداية جديداً ممن جهّز لك النظام. الموظفون والسجلات تبقى كما هي.</p></div>
   </div>
 </section>
-<section class="ends"><a class="pill pill-main chat" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.9L3.5 20.5l4.2-1.1A8.5 8.5 0 1 0 12 3.5Z" /><path d="M8.5 10.5h7M8.5 14h4.5" /></svg>اسألنا بواتساب</a><p class="company" hidden></p><nav class="foot-links"><a href="index.html">الصفحة الرئيسية</a><a href="guide.html">دليل الاستخدام</a><a href="privacy.html">الخصوصية</a></nav></section>
+<section class="ends"><a class="pill pill-main chat" href="https://wa.me/9647779836432" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.9L3.5 20.5l4.2-1.1A8.5 8.5 0 1 0 12 3.5Z" /><path d="M8.5 10.5h7M8.5 14h4.5" /></svg>اسألنا بواتساب</a><p class="company" hidden></p><p>الدعم: <a href="tel:+9647779836432" dir="ltr">0777 983 6432</a><br />جميع الحقوق محفوظة © 2026</p><nav class="foot-links"><a href="index.html">الصفحة الرئيسية</a><a href="guide.html">دليل الاستخدام</a><a href="privacy.html">الخصوصية</a></nav></section>
 </main>
 <svg width="0" height="0" class="defs" aria-hidden="true"><defs><linearGradient id="mark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8f7dff" /><stop offset="1" stop-color="#37c8f5" /></linearGradient></defs></svg>
 <script>(() => {

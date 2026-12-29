@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl" data-name="Shadow Gaming" data-kind="shop">
 <head>
 <meta charset="utf-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-xil8uKrLb9cs1zI47iqYIAwT/rMzy+LcPe9xw7abHeE='; style-src 'sha256-tld7Wh5H5Hy+wXGnlCLxURpbZO3zX7XrWP9e27odCxI='; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src 'self'; base-uri 'none'; form-action 'none'" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-WQdgfKTgnST4nomTIcVZdPGm0+1goGcIjLzYieinTK8='; style-src 'sha256-nuJMywhXS8tx67vh+Q9DEVoAmPSc5JifT9TJmBcaovI='; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src 'self'; base-uri 'none'; form-action 'none'" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
 <meta name="theme-color" content="#0c0a24" />
 <meta name="robots" content="noindex" />
@@ -153,18 +153,16 @@ a.down.rise { animation-delay: 1s; }
 .month-text { display: grid; gap: 18px; }
 .month-text h2 { font-size: clamp(34px, 4.4vw, 58px); }
 .sheet { display: grid; gap: 4px; padding: 16px; border-radius: 34px; background: var(--glass); border: 1px solid var(--edge); box-shadow: inset 0 1px rgb(255 255 255 / 0.16), 0 50px 120px -40px rgb(80 50 255 / 0.8); backdrop-filter: blur(26px) saturate(1.6); -webkit-backdrop-filter: blur(26px) saturate(1.6); }
-.sheet-row { display: grid; grid-template-columns: auto minmax(84px, 1fr) minmax(60px, 1.2fr) 5em 5.4em; align-items: center; gap: 12px; padding: 9px 8px; font-size: 15.5px; font-variant-numeric: tabular-nums; }
+.sheet-row { display: grid; grid-template-columns: auto minmax(84px, 1fr) minmax(60px, 1.2fr) 5.4em; align-items: center; gap: 12px; padding: 9px 8px; font-size: 15.5px; font-variant-numeric: tabular-nums; }
 .sheet-row b { font-weight: 600; white-space: nowrap; }
 .sheet .face { width: 42px; height: 42px; }
 .track { height: 8px; border-radius: 8px; background: rgb(255 255 255 / 0.1); overflow: hidden; }
 .track i { display: block; height: 100%; border-radius: 8px; background: linear-gradient(to left, var(--violet), var(--cyan)); transform-origin: right; scale: var(--long, 0) 1; }
 .hours { color: var(--soft); text-align: end; white-space: nowrap; }
-.pay { text-align: end; font-weight: 600; }
 .sheet-sum { display: flex; align-items: center; gap: 16px; margin-top: 8px; padding: 14px 16px; border-radius: 22px; background: rgb(255 255 255 / 0.08); font-variant-numeric: tabular-nums; }
 .sheet-sum b { flex: 1; }
 .sheet-sum span { white-space: nowrap; }
-.sum-pay { font-size: 21px; font-weight: 700; }
-.sum-hours { color: var(--soft); }
+.sum-hours { font-size: 21px; font-weight: 700; }
 .more { width: min(1160px, 100%); margin-inline: auto; padding: 8svh 22px 16svh; display: grid; gap: 40px; justify-items: center; text-align: center; }
 .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; width: 100%; text-align: start; }
 .tile { display: grid; grid-template-rows: 1fr auto auto; gap: 6px; padding: 22px; border-radius: 32px; background: var(--glass); border: 1px solid var(--edge); box-shadow: inset 0 1px rgb(255 255 255 / 0.14), 0 40px 80px -40px rgb(4 2 20 / 0.9); backdrop-filter: blur(24px) saturate(1.5); -webkit-backdrop-filter: blur(24px) saturate(1.5); opacity: 0; translate: 0 50px; scale: 0.95; transition: opacity 0.7s ease, translate 0.9s cubic-bezier(0.16, 1, 0.3, 1), scale 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
@@ -247,11 +245,8 @@ body { font-size: 16px; }
 .sheet-row { grid-template-columns: auto 1fr 5.6em; gap: 2px 11px; font-size: 15px; padding: 8px 6px; }
 .sheet-row .track { grid-column: 2 / 3; grid-row: 2; }
 .sheet-row .face { grid-row: span 2; }
-.sheet-row .hours { grid-column: 3; grid-row: 2; font-size: 13.5px; }
-.sheet-row .pay { grid-column: 3; grid-row: 1; }
+.sheet-row .hours { grid-column: 3; grid-row: 1 / 3; align-self: center; font-size: 15px; }
 .sheet-sum { gap: 10px; padding: 12px 14px; }
-.sum-pay { font-size: 18px; }
-.sum-hours { font-size: 14px; }
 .grid { gap: 12px; }
 .tile, .tile-wide { grid-column: 1 / -1; }
 }
@@ -390,15 +385,15 @@ h1 br { display: none; }
   <section class="month" data-scene="month">
     <div class="month-text">
       <h2>آخر الشهر جاهز<br />قبل أن تسأل.</h2>
-      <p>ساعات كل موظف، وراتبه، وخصوماته. محسوبة وحدها، وجاهزة للطباعة أو الإرسال بواتساب.</p>
+      <p>ساعات كل موظف، وتأخيره، وغيابه. محسوبة وحدها، وجاهزة للطباعة أو الإرسال بواتساب.</p>
     </div>
     <div class="sheet">
-      <div class="sheet-row" data-hours="214" data-pay="1000000"><span class="face s0"></span><b>علي حسين</b><i class="track"><i></i></i><span class="hours"></span><span class="pay"></span></div>
-      <div class="sheet-row" data-hours="198" data-pay="812500"><span class="face s2"></span><b>مصطفى جبار</b><i class="track"><i></i></i><span class="hours"></span><span class="pay"></span></div>
-      <div class="sheet-row" data-hours="187" data-pay="750000"><span class="face s3"></span><b>زينب كاظم</b><i class="track"><i></i></i><span class="hours"></span><span class="pay"></span></div>
-      <div class="sheet-row" data-hours="176" data-pay="625000"><span class="face s4"></span><b>نور سالم</b><i class="track"><i></i></i><span class="hours"></span><span class="pay"></span></div>
-      <div class="sheet-row" data-hours="161" data-pay="563500"><span class="face s1"></span><b>حيدر عباس</b><i class="track"><i></i></i><span class="hours"></span><span class="pay"></span></div>
-      <div class="sheet-sum"><b>المجموع</b><span class="sum-hours"></span><span class="sum-pay"></span></div>
+      <div class="sheet-row" data-hours="214"><span class="face s0"></span><b>علي حسين</b><i class="track"><i></i></i><span class="hours"></span></div>
+      <div class="sheet-row" data-hours="198"><span class="face s2"></span><b>مصطفى جبار</b><i class="track"><i></i></i><span class="hours"></span></div>
+      <div class="sheet-row" data-hours="187"><span class="face s3"></span><b>زينب كاظم</b><i class="track"><i></i></i><span class="hours"></span></div>
+      <div class="sheet-row" data-hours="176"><span class="face s4"></span><b>نور سالم</b><i class="track"><i></i></i><span class="hours"></span></div>
+      <div class="sheet-row" data-hours="161"><span class="face s1"></span><b>حيدر عباس</b><i class="track"><i></i></i><span class="hours"></span></div>
+      <div class="sheet-sum"><b>المجموع</b><span class="sum-hours"></span></div>
     </div>
   </section>
 
@@ -433,7 +428,7 @@ h1 br { display: none; }
       <article class="tile tile-wide">
         <div class="tile-art art-own" aria-hidden="true"><span class="own-dot"></span><b>أنت في المحل</b><span>منذ 7:01 م</span></div>
         <h3>صفحة لكل موظف</h3>
-        <p>يفتحها من رابطه على موبايله، بلا تنزيل. يسجّل فيها دخوله وخروجه، ويرى دوامه وساعاته وإجازاته.</p>
+        <p>يفتحها باسمه وكلمة سره على موبايله، بلا تنزيل. يسجّل فيها دخوله وخروجه، ويرى دوامه وساعاته وإجازاته.</p>
       </article>
     </div>
   </section>
@@ -450,7 +445,9 @@ h1 br { display: none; }
       </div>
     </div>
     <footer>
-      <nav><a href="guide.html">دليل الاستخدام</a><a href="privacy.html">الخصوصية</a></nav>
+      <nav><a href="app.html">دخول الإدارة</a><a href="app.html?me">دخول الموظفين</a><a href="guide.html">دليل الاستخدام</a><a href="privacy.html">الخصوصية</a></nav>
+      <nav><a href="https://wa.me/9647779836432" target="_blank" rel="noopener">واتساب الدعم</a><a href="tel:+9647779836432">اتصال <span dir="ltr">0777 983 6432</span></a></nav>
+      <p>جميع الحقوق محفوظة © 2026</p>
       النسخة التجريبية بأسماء وأوقات غير حقيقية. الخريطة: <span dir="ltr">© OpenStreetMap contributors, Overture Maps Foundation, Microsoft</span>
     </footer>
   </section>
@@ -2635,9 +2632,9 @@ function along(line, part) {
   }
 }
 const HOUR = at('.hour-text')
-const PARTS = { sky: at('.hour-sky'), track: at('.hour-track i'), veil: at('.veil'), hero: at('.hero-text'), show: at('.show-text'), device: at('.device'), now: at('.count-now'), ring: at('.count'), hours: at('.sum-hours'), pay: at('.sum-pay'), decks: all('.cards') }
+const PARTS = { sky: at('.hour-sky'), track: at('.hour-track i'), veil: at('.veil'), hero: at('.hero-text'), show: at('.show-text'), device: at('.device'), now: at('.count-now'), ring: at('.count'), hours: at('.sum-hours'), decks: all('.cards') }
 const cards = all('[data-from]').map((node) => ({ node, scene: node.closest('[data-scene]').dataset.scene, from: Number(node.dataset.from) }))
-const rows = all('.sheet-row').map((node) => ({ node, hours: Number(node.dataset.hours), pay: Number(node.dataset.pay), said: at('.hours', node), paid: at('.pay', node) }))
+const rows = all('.sheet-row').map((node) => ({ node, hours: Number(node.dataset.hours), said: at('.hours', node) }))
 const most = Math.max(...rows.map(({ hours }) => hours))
 const plain = new Intl.NumberFormat('en-US')
 const kept = new Map()
@@ -2685,17 +2682,14 @@ function page(place, now) {
   const up = ease((place + high * 0.95 - sections.panel.top - showTall - high * 0.14) / (high * 0.75))
   say(PARTS.device, '--up', near(up))
   const long = (place + high * 0.9 - sections.month.top) / Math.min(high, sections.month.tall)
-  let [hours, pay] = [0, 0]
+  let hours = 0
   rows.forEach((row, k) => {
     const part = 1 - (1 - clamp((long - 0.18 - k * 0.05) / 0.55)) ** 3
     hours += row.hours * part
-    pay += row.pay * part
     say(row.node, '--long', near((part * row.hours) / most))
     say(row.said, 'text', `${Math.round(row.hours * part)} ساعة`)
-    say(row.paid, 'text', plain.format(Math.round((row.pay * part) / 250) * 250))
   })
   say(PARTS.hours, 'text', `${plain.format(Math.round(hours))} ساعة`)
-  say(PARTS.pay, 'text', `${plain.format(Math.round(pay / 250) * 250)} د.ع`)
 }
 const canvas = at('.city')
 const tags = { in: at('.tag-in'), out: at('.tag-out'), forgot: at('.tag-off') }
